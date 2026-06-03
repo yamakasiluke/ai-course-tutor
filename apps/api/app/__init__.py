@@ -1,0 +1,2 @@
+"""AI Course Tutor API."""
+
